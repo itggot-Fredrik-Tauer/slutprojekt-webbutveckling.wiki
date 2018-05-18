@@ -1,3 +1,17 @@
+# 2018-05-18
+
+## Vad har jag gjort idag?
+
+Jag har gjort en slideshow på min huvudsida och redigerat bilderna jag ska använda i slideshowen i photoshop.
+
+## Vad har varit svårt/vad har jag lärt mig?
+
+Det som var svårt var att hitta inspiration för det som skulle vara på min slideshow. Jag har även lärt mig några nya transform verktyg i photoshop.
+
+## Vad ska jag göra nästa gång?
+
+Göra klart mina andra delsidor och använda sass.
+
 # 2018-04-20
 
 ## Vad har jag gjort idag?
